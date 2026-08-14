@@ -1,0 +1,2 @@
+# IYUNGA-SECONDARY-SCHOOL
+static website
